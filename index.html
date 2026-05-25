@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Music Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>My Music Portfolio</h1>
+    <p>Beat Matching • Mashup • Cut-Up • Dubbing • Medley • Remix</p>
+  </header>
+
+  <section class="about">
+    <h2>About Me</h2>
+    <p>
+      I am a passionate music editor and remix creator who enjoys combining sounds,
+      rhythms, and creative transitions into unique musical experiences.
+      My work focuses on beat matching, mashups, medleys, remixes, and creative audio editing.
+      Every project is designed to create energy, emotion, and smooth musical flow.
+    </p>
+  </section>
+
+  <section class="music-section">
+    <h2>My Works</h2>
+
+    <div class="song">
+      <div>
+        <h3>Beat Matching</h3>
+        <p>Smooth tempo synchronization and transitions.</p>
+      </div>
+      <button onclick="playSong('e-portfolio/beatmatching.mp3')">Play</button>
+    </div>
+
+    <div class="song">
+      <div>
+        <h3>Mashup</h3>
+        <p>Creative combination of multiple songs into one track.</p>
+      </div>
+      <button onclick="playSong('e-portfolio/mashup.mp3')">Play</button>
+    </div>
+
+    <div class="song">
+      <div>
+        <h3>Cut-Up</h3>
+        <p>Fast-paced edits and rhythmic vocal slicing.</p>
+      </div>
+      <button onclick="playSong('e-portfolio/cutup.mp3')">Play</button>
+    </div>
+
+    <div class="song">
+      <div>
+        <h3>Dubbing</h3>
+        <p>Audio dubbing and vocal enhancement projects.</p>
+      </div>
+      <button onclick="playSong('e-portfolio/dubbing.mp3')">Play</button>
+    </div>
+
+    <div class="song">
+      <div>
+        <h3>Medley</h3>
+        <p>Multiple tracks blended into one seamless performance.</p>
+      </div>
+      <button onclick="playSong('e-portfolio/medley.mp3')">Play</button>
+    </div>
+
+    <div class="song">
+      <div>
+        <h3>Remix</h3>
+        <p>Reimagined versions of songs with a fresh new style.</p>
+      </div>
+      <button onclick="playSong('e-portfolio/remix.mp3')">Play</button>
+    </div>
+  </section>
+
+  <section class="masterpiece">
+    <h2>My Masterpiece</h2>
+
+    <div class="masterpiece-card">
+      <h3>Ultimate Music Experience</h3>
+      <p>
+        A special project showcasing my best transitions, edits,
+        emotional build-ups, and creative sound design.
+      </p>
+
+      <button onclick="playSong('e-portfolio/masterpiece.mp3')">
+        Play Masterpiece
+      </button>
+    </div>
+  </section>
+
+  <div class="player">
+    <audio id="audioPlayer" controls></audio>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

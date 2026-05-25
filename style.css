@@ -1,0 +1,98 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom, #0f0f0f, #1a1a1a);
+  color: white;
+}
+
+header {
+  background: linear-gradient(90deg, #170ada, #0bbcc2);
+  text-align: center;
+  padding: 40px 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 42px;
+}
+
+header p {
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+.about,
+.music-section,
+.masterpiece {
+  padding: 40px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.about h2,
+.music-section h2,
+.masterpiece h2 {
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+.song {
+  background: #1f1f1f;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.2s ease;
+}
+
+.song:hover {
+  transform: scale(1.02);
+}
+
+.song h3 {
+  margin: 0;
+}
+
+.song p {
+  margin-top: 5px;
+  color: #ccc;
+}
+
+button {
+  background: #0514da;
+  border: none;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background: #fc0505;
+}
+
+.masterpiece-card {
+  background: linear-gradient(135deg, #0c10da, #02b3c0ab);
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+}
+
+.player {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: #111;
+  padding: 10px;
+}
+
+audio {
+  width: 100%;
+}
